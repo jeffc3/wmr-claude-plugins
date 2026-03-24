@@ -1,0 +1,14 @@
+{
+  "name": "wmr-dashboard-tools",
+  "version": "0.1.0",
+  "description": "Agentic dashboard audit and validation tools for WMR Intelligence",
+  "author": {
+    "name": "jeffc3"
+  },
+  "agents": [
+    "../agents/"
+  ],
+  "commands": [
+    "../skills/"
+  ]
+}

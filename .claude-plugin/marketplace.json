@@ -1,0 +1,9 @@
+{
+  "plugins": [
+    {
+      "name": "wmr-dashboard-tools",
+      "source": "./plugins/wmr-dashboard-tools",
+      "description": "Agentic dashboard audit and validation tools for WMR Intelligence — 4-persona reviews, upstream change detection, and automated PR creation"
+    }
+  ]
+}
